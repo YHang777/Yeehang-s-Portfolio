@@ -69,7 +69,7 @@ ul.points li::marker { color: var(--floor); }
 .phones { display: grid; grid-template-columns: repeat(3, 1fr); gap: .9rem; }
 .phones img { border-radius: 12px; border: 1px solid var(--line); width: 100%; aspect-ratio: 9 / 19.7; object-fit: cover; }
 
-/* Feature: Echo Loop */
+/* Hobby projects */
 .night { background: var(--night); color: #e9eef2; }
 .night .lede, .night .stack { color: #a9b6c0; }
 .night .stack strong { color: #fff; }
@@ -79,7 +79,8 @@ ul.points li::marker { color: var(--floor); }
 .night .btn.main:hover { background: #ffd27a; border-color: #ffd27a; }
 .night ul.points li::marker { color: #f0bd55; }
 .night .cols { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 4vw, 4rem); margin-top: 2rem; }
-.night .cols ul { margin-top: 0; }
+.night .banner { margin-top: 2rem; }
+.night h3 { font-size: 1.6rem; }
 
 /* Experience and education rows */
 .rows { border-top: 1px solid var(--line); margin-top: 2rem; }

@@ -1,23 +1,67 @@
-# Lim Yee Hang: portfolio
+# Hi there, I'm Yeehang! 👋
 
-Live site: **https://yhang777.github.io/Yeehang-s-Portfolio/**
+### 🎓 Software Engineering Student @ TAR UMT (Penang)
 
-I'm a software engineering student at TAR UMT Penang (coursework completed 2026) and a former
-intern at AICode Sdn Bhd, looking for a junior software engineer role.
+Welcome to my personal portfolio!
 
-## Main projects
+👉 **[View my portfolio website](https://yhang777.github.io/Yeehang-s-Portfolio/)**
 
-| Project | What it is | Built with |
-|---|---|---|
-| [Intellar](https://github.com/YHang777/Intellar) | AR interior design app and furniture marketplace (final year project) | Flutter, Kotlin, ARCore, Node.js, React, Firebase |
-| [Echo Loop](https://github.com/YHang777/EchoLoop) | Co-op time-loop heist game for 1–4 players | Godot, GDScript, ENet |
-| [DiPlay fork](https://github.com/YHang777/DiPlay-Android-8.1-CarPlay-adapter-Wired-to-Wireless-can-use) | Audio and Wi-Fi fixes for wireless CarPlay on older head units | Kotlin, Android |
+- 💼 I am actively looking for a **Junior Software Engineer** role.
+- 🏢 **Experience:** Software Developer Intern at AICode Sdn Bhd (Jan – Jul 2026).
+- 🎓 **Degree:** Bachelor of Software Engineering (Honours), coursework completed 2026.
+- 📜 **Previous Education:** Diploma in Information Technology (2024).
 
-## About this site
+---
 
-Plain HTML and CSS with no build step. Styles are in `css/style.css` and project pages are in
-`projects/`. Pushing to `main` deploys it through GitHub Pages.
+## 🚀 Featured Project: Intellar
+*Final Year Project*
 
-## Contact
+An Android app for planning a room in **Augmented Reality** and buying the furniture for it. It places furniture at true size on a real floor, and includes a 3D room planner, an AI design assistant, a seller marketplace and a web admin console.
 
-yeehang119@gmail.com
+**[Source code](https://github.com/YHang777/Intellar)** · **[See how it works](https://yhang777.github.io/Yeehang-s-Portfolio/projects/fyp.html)**
+
+---
+
+## 🎮 Hobby Projects
+
+Things I build in my own time, out of curiosity.
+
+### 👻 Echo Loop
+A game idea that suddenly came to me, so I tried to make it. It is a co-op heist for 1–4 players where each loop rewinds and your last run comes back as a ghost to help you. Playable prototype, made with **Godot**.
+
+**[Source code](https://github.com/YHang777/EchoLoop)** · **[Watch the teaser](https://yhang777.github.io/Yeehang-s-Portfolio/projects/echo-loop.html)**
+
+### 🚗 DiPlay fork
+I forked [DiPlay](https://github.com/shihabal3amri/DiPlay) so I could use CarPlay on my own car head unit. I lowered the minimum Android version to 8.1 and fixed the audio stutter. Written in **Kotlin**.
+
+**[Source code](https://github.com/YHang777/DiPlay-Android-8.1-CarPlay-adapter-Wired-to-Wireless-can-use)** · **[What I changed](https://yhang777.github.io/Yeehang-s-Portfolio/projects/diplay.html)**
+
+---
+
+## 🛠️ Technologies & Tools
+
+### Languages & Frameworks
+![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
+![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+
+### Backend & Database
+![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
+![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
+
+### Concepts & Tools
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![Agile](https://img.shields.io/badge/Agile_Scrum-Methodology-blue?style=for-the-badge)
+![OpenCV](https://img.shields.io/badge/Computer_Vision-OpenCV-green?style=for-the-badge)
+![Godot](https://img.shields.io/badge/Godot-%23478CBF.svg?style=for-the-badge&logo=godot-engine&logoColor=white)
+
+---
+
+## 📫 Contact
+
+**yeehang119@gmail.com**
