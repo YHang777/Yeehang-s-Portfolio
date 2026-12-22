@@ -1,162 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AR Furniture (FYP) | Yeehang</title>
-    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <style>
-        :root { --text-dark: #1d1d1f; --accent-blue: #0066cc; }
-        body { font-family: 'Inter', sans-serif; color: var(--text-dark); background: #fff; padding-bottom: 80px;}
-        .back-nav { padding: 20px 0; border-bottom: 1px solid #eee; position: sticky; top: 0; background: rgba(255,255,255,0.9); backdrop-filter: blur(10px); z-index: 100;}
-        .back-link { display: flex; align-items: center; color: var(--accent-blue); font-weight: 600; text-decoration: none; }
-        .project-header { padding: 60px 0 40px 0; }
-        .project-title { font-size: 2.5rem; font-weight: 700; margin: 0; }
-        .project-subtitle { font-size: 1.2rem; color: #666; margin-top: 10px; }
-        
-        /* --- GRID LAYOUT FIX --- */
-        .gallery-grid { 
-            display: grid; 
-            grid-template-columns: 1fr 1fr; /* Creates 2 equal columns (2x2 layout) */
-            gap: 40px; 
-            margin-top: 40px; 
-        } 
-        
-        .gallery-item { 
-            border-radius: 12px; 
-            overflow: hidden; 
-            box-shadow: 0 4px 12px rgba(0,0,0,0.1); 
-            background: white; 
-            border: 1px solid #eee; 
-            display: flex;
-            flex-direction: column;
-        }
-        
-        /* Image container to control sizing better */
-        .image-container {
-            padding: 20px;
-            background: #fafafa;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            flex-grow: 1; /* Ensures images take up available space */
-        }
-
-        .gallery-item img { 
-            max-width: 100%; 
-            height: auto; 
-            max-height: 500px; /* Prevents extremely tall images */
-            object-fit: contain;
-            display: block; 
-        }
-        
-        .gallery-caption { 
-            padding: 20px; 
-            font-size: 1rem; 
-            color: #333; 
-            background: #fff; 
-            border-top: 1px solid #eee; 
-            height: 100%; /* Ensures captions align if texts vary in length */
-        }
-
-        /* --- RESPONSIVE: Stack on Mobile --- */
-        @media only screen and (max-width: 768px) {
-            .gallery-grid {
-                grid-template-columns: 1fr; /* Switch to 1 column on mobile */
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intellar | Lim Yee Hang</title>
+<meta name="description" content="Intellar: true-size AR furniture, a 3D planner, an AI assistant and a marketplace, built with Flutter, ARCore and Node.js.">
+<meta property="og:title" content="Intellar | Lim Yee Hang">
+<meta property="og:description" content="Intellar: true-size AR furniture, a 3D planner, an AI assistant and a marketplace, built with Flutter, ARCore and Node.js.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-
-    <div class="back-nav">
-        <div class="container">
-            <a href="../index.html" class="back-link">
-                <i class="material-icons">arrow_back</i> Back to Portfolio
-            </a>
-        </div>
-    </div>
-
-    <div class="container">
-        
-        <header class="project-header">
-            <h1 class="project-title">AR Furniture App (FYP)</h1>
-            <p class="project-subtitle">Augmented Reality Visualization & Interior Design</p>
-            <div style="margin-top: 20px;">
-                <span class="new badge blue" data-badge-caption="Flutter"></span>
-                <span class="new badge blue" data-badge-caption="ARCore"></span>
-                <span class="new badge blue" data-badge-caption="Gen AI"></span>
-                <span class="new badge blue" data-badge-caption="Firebase"></span>
-            </div>
-        </header>
-
-        <div class="row">
-            <div class="col s12 m10">
-                <h5>Project Overview</h5>
-                <p>
-                    This project addresses the common challenge of "visualizing before buying." It is a mobile application that allows users to place high-fidelity 3D models of furniture into their real-world environment using Augmented Reality.
-                    The system integrates AI assistance to help users choose furniture and saves layout designs for future reference.
-                </p>
-                <p><strong>Key Features Developed:</strong></p>
-                <ul class="browser-default" style="padding-left: 20px;">
-                    <li><strong>Smart Catalog:</strong> Cloud-connected inventory system fetching real-time data from Firebase.</li>
-                    <li><strong>AR Visualization Engine:</strong> Detects floor planes to anchor 3D objects with stability.</li>
-                    <li><strong>Design Persistence:</strong> Saves AR placement coordinates so users can recover their room layout later.</li>
-                    <li><strong>AI Consultant:</strong> Integrated chatbot for furniture inquiries with smart cart actions.</li>
-                </ul>
-            </div>
-        </div>
-
-        <h5>System Design & Interface</h5>
-        
-        <div class="gallery-grid">
-            
-            <div class="gallery-item">
-                <div class="image-container">
-                    <img src="../images/productcatalog.png" alt="Product Catalog Interface">
-                </div>
-                <div class="gallery-caption">
-                    <strong>1. Product Catalog Interface:</strong> 
-                    Users can browse categories (e.g., Chairs, Tables). The UI displays essential details like price and dimensions, with a "View in AR" button to launch the camera.
-                </div>
-            </div>
-
-            <div class="gallery-item">
-                <div class="image-container">
-                    <img src="../images/arview.png" alt="AR Visualization">
-                </div>
-                <div class="gallery-caption">
-                    <strong>2. Real-time AR Placement:</strong> 
-                    Using surface detection, the app identifies the floor and places the 3D model. Users can rotate and move the furniture to see exactly how it fits in their space.
-                </div>
-            </div>
-
-            <div class="gallery-item">
-                <div class="image-container">
-                    <img src="../images/saveddesign.png" alt="Saved Layouts">
-                </div>
-                <div class="gallery-caption">
-                    <strong>3. Saved Designs & Layout Recovery:</strong> 
-                    Users can save their current AR session. This stores the specific placement and orientation of furniture, allowing them to reload a previous room arrangement instantly without needing to redesign from scratch.
-                </div>
-            </div>
-
-            <div class="gallery-item">
-                <div class="image-container">
-                    <img src="../images/ai.png" alt="AI Chatbot Interface">
-                </div>
-                <div class="gallery-caption">
-                    <strong>4. AI Interior Assistant:</strong> 
-                    An integrated AI module allows users to ask questions about furniture materials or style advice. It features an instant "Add to Cart" button for convenience.
-                    <br><em style="font-size: 0.9rem; color: #666;">(Future Roadmap: Implementing auto-popups where the AI suggests items based on keywords detected in the conversation.)</em>
-                </div>
-            </div>
-
-        </div>
-
-    </div>
-
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><nav class="wrap" aria-label="Main">
+<a class="name" href="../index.html">Lim Yee Hang</a>
+<a href="../index.html#work">Work</a>
+<a href="../index.html#experience">Experience</a>
+<a href="../index.html#contact">Contact</a>
+<a href="../Resume_Lim_Yee_Hang.pdf">Resume</a>
+</nav></header>
+<main id="main">
+<div class="wrap project"><h1>Intellar</h1><p class="lede">AI and AR interior design with a local furniture marketplace, for Android. Final year project, designed and built solo.</p>
+<p class="stack"><strong>Built with</strong> Flutter, Riverpod, Kotlin, ARCore, SceneView, Node.js, Express, TypeScript, React, Firebase, Supabase, Stripe (test mode), Google Gemini</p><div class="actions"><a class="btn main" href="https://github.com/YHang777/Intellar/releases">Download the APK</a><a class="btn" href="https://github.com/YHang777/Intellar">Source code</a></div></div>
+<div class="wrap body"><h2>The problem</h2><p>Homeowners find it hard to picture furniture in their own rooms, and small local sellers find it hard to sell online. In my survey of 144 people, 58.3% had run into design problems and 70% found it hard to decide.</p>
+<h2>AR that holds up in a real room</h2><p>ARCore’s surface detection is noisy on plain white walls and glossy tiles, which is what many homes here have. I modified the AR plugin in Kotlin to improve it:</p><ul class="points"><li>Walls are re-fitted from the camera’s depth points with RANSAC and least squares, including walls ARCore never reports.</li><li>Planes are remembered between frames, squared to the room and locked, but can still correct themselves when the evidence disagrees.</li><li>Floor height stays steady on reflective floors, and the floor is trimmed where it meets a wall.</li></ul><div class="gallery tall"><figure><img src="../images/intellar/ar-guide.jpg" width="480" height="1050" loading="lazy" alt="Scanning guide"><figcaption>A first-visit guide shows how to scan</figcaption></figure>
+<figure><img src="../images/intellar/ar-detect.jpg" width="480" height="1050" loading="lazy" alt="Detected floor and walls"><figcaption>Floor in green, walls in blue</figcaption></figure>
+<figure><img src="../images/intellar/ar-wall.jpg" width="480" height="1050" loading="lazy" alt="Wall lined up with a door"><figcaption>The fitted wall lines up with the door</figcaption></figure>
+<figure><img src="../images/intellar/ar-placed.jpg" width="480" height="1050" loading="lazy" alt="Bar stool in AR"><figcaption>A bar stool at its real size</figcaption></figure>
+</div><h2>Plan, ask and buy</h2><div class="gallery tall"><figure><img src="../images/intellar/planner.jpg" width="242" height="539" loading="lazy" alt="Room planner"><figcaption>3D room planner</figcaption></figure>
+<figure><img src="../images/intellar/walkthrough.jpg" width="540" height="1200" loading="lazy" alt="Walkthrough"><figcaption>First-person walkthrough</figcaption></figure>
+<figure><img src="../images/intellar/ai-assistant.jpg" width="540" height="1200" loading="lazy" alt="AI assistant"><figcaption>The assistant gives a reason for each pick</figcaption></figure>
+<figure><img src="../images/intellar/marketplace.jpg" width="242" height="539" loading="lazy" alt="Marketplace"><figcaption>Marketplace of local sellers</figcaption></figure>
+</div><h2>Backend and security</h2><ul class="points"><li>The app holds no third-party secret keys. It sends a Firebase sign-in token to the backend, which calls Gemini, Stripe and Tripo.</li><li>The server writes all money fields on orders. Unpaid checkouts expire after 15 minutes and return their stock.</li><li>The server checks every AI suggestion against the live catalogue, so the assistant can’t invent products.</li><li>A React admin console covers accounts, seller verification, flagged photos and commission revenue.</li></ul><h2>Test results</h2><table><tr><th>Level</th><th>Result</th></tr><tr><td>Flutter unit and widget tests</td><td>1,587 of 1,588 passed, 1 skipped</td></tr><tr><td>Backend API tests</td><td>All 294 passed</td></tr><tr><td>Manual test cases</td><td>58 of 60 passed, 2 partly met</td></tr><tr><td>AR wall accuracy on a phone</td><td>0–3 cm held still, 5–8 cm moving</td></tr></table>
+<p style="margin-top:3rem"><a href="../index.html#work">Back to all work</a></p></div>
+</main>
+<footer class="wrap">Lim Yee Hang, Sungai Petani, Kedah, Malaysia</footer>
 </body>
 </html>

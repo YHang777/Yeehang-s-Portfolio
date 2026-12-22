@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DiPlay fork | Lim Yee Hang</title>
+<meta name="description" content="DiPlay fork: audio and Wi-Fi fixes for wireless CarPlay on older Android head units.">
+<meta property="og:title" content="DiPlay fork | Lim Yee Hang">
+<meta property="og:description" content="DiPlay fork: audio and Wi-Fi fixes for wireless CarPlay on older Android head units.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><nav class="wrap" aria-label="Main">
+<a class="name" href="../index.html">Lim Yee Hang</a>
+<a href="../index.html#work">Work</a>
+<a href="../index.html#experience">Experience</a>
+<a href="../index.html#contact">Contact</a>
+<a href="../Resume_Lim_Yee_Hang.pdf">Resume</a>
+</nav></header>
+<main id="main">
+<div class="wrap project"><h1>DiPlay fork</h1><p class="lede">Wireless CarPlay for Android head units. I adapted an open-source receiver to run reliably on my own Android 8.1 unit.</p>
+<p class="stack"><strong>Built with</strong> Kotlin, Android SDK, MediaCodec, RTP</p><div class="actions"><a class="btn main" href="https://github.com/YHang777/DiPlay-Android-8.1-CarPlay-adapter-Wired-to-Wireless-can-use">Source code</a><a class="btn" href="https://github.com/shihabal3amri/DiPlay">Original project</a></div></div>
+<div class="wrap body"><h2>The problem</h2><p>On my low-powered head unit, wireless audio cut out, then skipped ahead. The app also expected to host its own hotspot, while my setup already had a Wi-Fi network from a CarPlay adapter.</p>
+<h2>What I changed</h2><ul class="points"><li>Lost audio packets are filled with silence, so the music stays on its timeline instead of speeding up.</li><li>Packets that arrive out of order are put back in timestamp order before decoding, and duplicates are dropped.</li><li>After an underrun, playback resumes from a 200 ms cushion instead of 1,000 ms. That removed gaps of about 2.7 seconds.</li><li>The app can join an existing Wi-Fi network as a client and advertises the right address to the iPhone.</li><li>Minimum Android version lowered to 8.1.</li></ul><h2>Result</h2><p>I released the build on GitHub, where it has passed 200 downloads. DiPlay is the work of its original authors; the changes above are mine. It is a community project and isn’t affiliated with or certified by Apple.</p>
+<p style="margin-top:3rem"><a href="../index.html#work">Back to all work</a></p></div>
+</main>
+<footer class="wrap">Lim Yee Hang, Sungai Petani, Kedah, Malaysia</footer>
+</body>
+</html>

@@ -1,48 +1,23 @@
-# Hi there, I'm Yeehang! 👋
+# Lim Yee Hang: portfolio
 
-### 🎓 Software Engineering Student @ TAR UMT (Penang)
+Live site: **https://yhang777.github.io/Yeehang-s-Portfolio/**
 
-Welcome to my personal portfolio!
+I'm a software engineering student at TAR UMT Penang (coursework completed 2026) and a former
+intern at AICode Sdn Bhd, looking for a junior software engineer role.
 
-- 🔭 I’m currently working on an **AR Furniture Mobile App** (FYP).
-- 💼 I am actively looking for an **Internship** for 2026.
-- 🎓 **Graduation:** Class of 2026.
-- 📜 **Previous Education:** Diploma in Information Technology (2023).
+## Main projects
 
----
+| Project | What it is | Built with |
+|---|---|---|
+| [Intellar](https://github.com/YHang777/Intellar) | AR interior design app and furniture marketplace (final year project) | Flutter, Kotlin, ARCore, Node.js, React, Firebase |
+| [Echo Loop](https://github.com/YHang777/EchoLoop) | Co-op time-loop heist game for 1–4 players | Godot, GDScript, ENet |
+| [DiPlay fork](https://github.com/YHang777/DiPlay-Android-8.1-CarPlay-adapter-Wired-to-Wireless-can-use) | Audio and Wi-Fi fixes for wireless CarPlay on older head units | Kotlin, Android |
 
-## 🛠️ Technologies & Tools
+## About this site
 
-Here are the technologies I have worked with during my studies and projects:
+Plain HTML and CSS with no build step. Styles are in `css/style.css` and project pages are in
+`projects/`. Pushing to `main` deploys it through GitHub Pages.
 
-### Languages & Frameworks
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+## Contact
 
-### Backend & Database
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Concepts & Tools
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Agile](https://img.shields.io/badge/Agile_Scrum-Methodology-blue?style=for-the-badge)
-![OpenCV](https://img.shields.io/badge/Computer_Vision-OpenCV-green?style=for-the-badge)
-
----
-
-## 🚀 Featured Project: AR Furniture App
-*Final Year Project*
-
-Developing a mobile application using **Flutter** and **Firebase** that utilizes Augmented Reality to allow users to visualize furniture in their homes before buying.
-
----
-
-## 🔗 Portfolio Link
-
-You can view my full portfolio website here:
-👉 **[http://yhang777.github.io/Yeehang-s-Portfolio/]**
-
----
-
+yeehang119@gmail.com

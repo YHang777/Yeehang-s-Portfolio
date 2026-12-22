@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Echo Loop | Lim Yee Hang</title>
+<meta name="description" content="Echo Loop: a co-op time-loop heist game in Godot with deterministic lockstep networking.">
+<meta property="og:title" content="Echo Loop | Lim Yee Hang">
+<meta property="og:description" content="Echo Loop: a co-op time-loop heist game in Godot with deterministic lockstep networking.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><nav class="wrap" aria-label="Main">
+<a class="name" href="../index.html">Lim Yee Hang</a>
+<a href="../index.html#work">Work</a>
+<a href="../index.html#experience">Experience</a>
+<a href="../index.html#contact">Contact</a>
+<a href="../Resume_Lim_Yee_Hang.pdf">Resume</a>
+</nav></header>
+<main id="main">
+<div class="wrap project"><h1>Echo Loop</h1><p class="lede">A co-op time-loop heist for one to four players, online or solo. Every run you make comes back as a ghost and joins the crew.</p>
+<p class="stack"><strong>Built with</strong> Godot 4.8, GDScript, ENet</p><div class="actions"><a class="btn main" href="https://github.com/YHang777/EchoLoop">Source code</a><a class="btn" href="https://github.com/YHang777/EchoLoop/blob/main/docs/media/EchoLoop_Trailer.mp4">Full trailer</a></div></div>
+<div class="wrap body"><figure><video controls muted loop playsinline preload="none" poster="../images/echoloop/teaser-poster.jpg" src="../images/echoloop/teaser.webm" width="1280" height="720"></video><figcaption>Teaser, captured in the game engine</figcaption></figure>
+<h2>The idea</h2><p>Every heist needs more hands at the same moment than your crew has. Loops last under a minute. When one ends the level rewinds, and each player leaves a ghost that repeats exactly what they did.</p>
+<h2>Engineering</h2><ul class="points"><li><strong>Deterministic simulation.</strong> Ghosts and online play both rely on replaying inputs exactly, so the same inputs must always give the same world.</li><li><strong>Lockstep networking.</strong> The host relays input bundles between up to four seats, with a delay that adapts to the connection.</li><li><strong>Generated heists with a fairness check.</strong> Players choose a difficulty. The host builds a level from a seed, and a solver plays it to prove it can be finished and to set its timers.</li><li><strong>Automated play.</strong> Bots complete levels through the real game code. A fuzzer runs random input twice and compares the world on every tick.</li><li><strong>Exploit testing.</strong> A test runs flooding, malicious and stalling clients against a host and checks that honest players keep playing.</li></ul><h2>In the game</h2><div class="gallery"><figure><img src="../images/echoloop/crew_ghost_guard.jpg" width="1280" height="720" loading="lazy" alt="Two players, a ghost and a guard"><figcaption>Two players, a ghost and a guard</figcaption></figure>
+<figure><img src="../images/echoloop/third_person_legup.jpg" width="1280" height="720" loading="lazy" alt="A player boosting another into a vent"><figcaption>One player boosts another into a vent</figcaption></figure>
+<figure><img src="../images/echoloop/vault_wheel.jpg" width="1280" height="720" loading="lazy" alt="The vault wheel"><figcaption>The vault wheel needs several people at once</figcaption></figure>
+<figure><img src="../images/echoloop/tablet_fog.jpg" width="1280" height="720" loading="lazy" alt="The planning tablet"><figcaption>The planning tablet shows only what has been scouted</figcaption></figure>
+</div>
+<p style="margin-top:3rem"><a href="../index.html#work">Back to all work</a></p></div>
+</main>
+<footer class="wrap">Lim Yee Hang, Sungai Petani, Kedah, Malaysia</footer>
+</body>
+</html>
