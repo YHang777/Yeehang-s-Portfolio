@@ -7,9 +7,21 @@ Welcome to my personal portfolio!
 👉 **[View my portfolio website](https://yhang777.github.io/Yeehang-s-Portfolio/)**
 
 - 💼 I am actively looking for a **Junior Software Engineer** role.
-- 🏢 **Experience:** Software Developer Intern at AICode Sdn Bhd (Jan – Jul 2026).
+- 🏢 **Experience:** Software Developer Intern at AICode Sdn Bhd (Jan – Jul 2026). [Details below](#-internship-aicode-sdn-bhd).
 - 🎓 **Degree:** Bachelor of Software Engineering (Honours), coursework completed 2026.
 - 📜 **Previous Education:** Diploma in Information Technology (2024).
+
+---
+
+## 🏢 Internship: AICode Sdn Bhd
+*Software Developer Intern, Jan – Jul 2026*
+
+I developed a website and an Android app for an office booking project, from the customer's booking to the staff's daily operations.
+
+- 📅 **Booking rules** that prevent clashes, block bookings on off days and make sure the correct room and items are booked.
+- 🤖 **AI assistant** that answers customers using only the data it is allowed to access, always read from the latest records.
+- 🎨 **Website editor** in the admin site, so staff can change the layout and content without programming.
+- 🚪 **Door access** integrated into the app.
 
 ---
 
